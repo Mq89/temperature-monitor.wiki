@@ -13,7 +13,7 @@
 | D        | 13   | 14    | GND        |
 | Digit 2  | 15   | 16    | Digit 1    |
 | 3V3      | 17   | 18    | A,L1       |
-| Red      | 19   | 20    | GND        |
+| Blue     | 19   | 20    | GND        |
 | Green    | 21   | 22    | G          |
-| F        | 23   | 24    | Blue       |
+| F        | 23   | 24    | Red        |
 | GND      | 25   | 26    | unused     |
