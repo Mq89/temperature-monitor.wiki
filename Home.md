@@ -17,3 +17,12 @@
 | Green    | 21   | 22    | G          |
 | F        | 23   | 24    | Red        |
 | GND      | 25   | 26    | unused     |
+
+## Resistors
+
+| LED       | Resistor |
+| --------- | -------- |
+| 7 segment | 47 Ohm   |
+| Red       | 100 Ohm  |
+| Blue      | 330 Ohm  |
+| Green     | 1 kOhm   |
