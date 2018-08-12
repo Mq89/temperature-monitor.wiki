@@ -3,7 +3,7 @@
 ## Wiring
 
 | Function | Left | Right | Function   |
-| -------- | ---- | ----- | ---------- |
+| -------- | :--: | :---: | ---------: |
 | 3V3      | 1    | 2     | 5V         |
 | C, L3    | 3    | 4     | 5V         |
 | Digit 4  | 5    | 6     | GND        |
@@ -21,7 +21,7 @@
 ## Resistors
 
 | LED       | Resistor |
-| --------- | -------- |
+| --------- | -------: |
 | 7 segment | 47 Ohm   |
 | Red       | 100 Ohm  |
 | Blue      | 330 Ohm  |
